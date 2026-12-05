@@ -1,5 +1,6 @@
 # RetroDB 한글패치 관리자 (`v0.1`)
 
+본 프로그램의 코드는 제미나이와의 협업을 통해 만들어졌습니다.<br>
 로컬에 보관 중인 콘솔 게임 한글패치 폴더를 스캔하여 [RetroDB 한글패치 DB](https://retrodb.info/krpatch)와 대조하고, 최신 버전 여부·폴더명 정리·버전 메타데이터(`.retrodb_ver`)를 관리하는 Windows용 Python GUI 도구입니다.
 
 ## 주요 기능
